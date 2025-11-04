@@ -52,6 +52,12 @@ input:focus, select:focus {
     box-shadow: 0 0 8px rgba(255, 20, 147, 0.3);
 }
 
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
 button {
     background: linear-gradient(45deg, #FF69B4, #FF1493);
     color: white;
@@ -60,11 +66,14 @@ button {
     border-radius: 25px;
     font-size: 1.1em;
     cursor: pointer;
-    width: 100%;
-    margin-top: 20px;
+    flex: 1;
     transition: all 0.3s ease;
     text-transform: uppercase;
     letter-spacing: 1px;
+}
+
+button.reset-button {
+    background: linear-gradient(45deg, #FFB6C1, #FF69B4);
 }
 
 button:hover {
@@ -135,4 +144,28 @@ button:disabled {
 .submitted-data p {
     color: #666;
     margin: 10px 0;
+}
+
+.debug-info {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff5f8;
+    border: 1px solid #FFB6C1;
+    border-radius: 8px;
+    font-size: 0.9em;
+}
+
+.debug-info p {
+    margin: 0 0 10px 0;
+    color: #FF1493;
+}
+
+.debug-info ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.debug-info li {
+    color: #666;
+    margin: 5px 0;
 }
