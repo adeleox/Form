@@ -1,0 +1,138 @@
+.app-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #FF1493;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Global styles */
+body {
+    background: linear-gradient(135deg, #FFE5F1 0%, #FFC0CB 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    color: #FF69B4;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #FFB6C1;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    background: #FFF5F8;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #FF1493;
+    box-shadow: 0 0 8px rgba(255, 20, 147, 0.3);
+}
+
+button {
+    background: linear-gradient(45deg, #FF69B4, #FF1493);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 20, 147, 0.4);
+}
+
+button:disabled {
+    background: #FFB6C1;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.error {
+    color: #FF1493;
+    font-size: 0.9em;
+    margin-top: 5px;
+    padding: 5px;
+    background: rgba(255, 20, 147, 0.1);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.error::before {
+    content: "⚠";
+}
+
+.password-container {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #FF69B4;
+    cursor: pointer;
+    padding: 5px;
+    width: auto;
+    margin: 0;
+}
+
+.toggle-password:hover {
+    color: #FF1493;
+    transform: translateY(-50%);
+    box-shadow: none;
+}
+
+.submitted-data {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    border: 2px solid #FFB6C1;
+}
+
+.submitted-data h3 {
+    color: #FF1493;
+    margin-top: 0;
+}
+
+.submitted-data p {
+    color: #666;
+    margin: 10px 0;
+}
